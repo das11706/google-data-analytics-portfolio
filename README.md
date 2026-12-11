@@ -50,8 +50,6 @@ Featured Projects
 
 Repository Structure
 
-Show Code
-Download diagram SVG
 
 How to Use
 
