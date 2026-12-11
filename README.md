@@ -20,7 +20,7 @@ Featured Projects
 • Objective: Evaluate changes in urban forestry maturity across New York City over a 20-year span by comparing average tree trunk diameters across three decennial census datasets.
 • Key SQL Techniques: AVG(), ROUND(), GROUP BY, multi-year dataset comparison
 • Key Findings:
-	• [Insert brief takeaway from your .csv results, e.g., Compared average trunk diameters across 1995, 2005, and 2015 to measure urban canopy growth.]
+	• Compared average trunk diameters across 1995, 2005, and 2015 to measure urban canopy growth.
 
 2. London Bicycle Hire: Rental Duration, Fleet & Station Analysis
 
@@ -35,7 +35,7 @@ Featured Projects
 • Objective: Filter and analyze London cycle hire records across trip durations, individual bike IDs, bicycle models, and start/end docking stations.
 • Key SQL Techniques: SELECT, WHERE conditional filtering (AND/OR), comparison operators, ORDER BY
 • Key Findings:
-	• [Insert brief takeaway from your .csv results, e.g., Isolated rides meeting specific duration thresholds and identified usage patterns across stations and bike models.]
+	• Isolated rides meeting specific duration thresholds and identified usage patterns across stations and bike models.
 
 3. U.S. Baby Names: Top 5 Naming Trends (2014)
 
@@ -46,7 +46,7 @@ Featured Projects
 • Objective: Identify the five most popular baby names in 2014 to summarize demographic naming preferences.
 • Key SQL Techniques: SUM(), GROUP BY, ORDER BY DESC, LIMIT
 • Key Findings:
-	• [Insert brief takeaway from your .csv results, e.g., Ranked the top 5 names by total occurrences in 2014.]
+	• Ranked the top 5 names by total occurrences in 2014.
 
 Repository Structure
 
