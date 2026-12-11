@@ -3,7 +3,7 @@ Google Data Analytics SQL Portfolio (BigQuery)
 
 Overview
 
-This repository showcases SQL data analysis projects completed using Google BigQuery. Each project demonstrates core analytical competencies—including multi-table querying, conditional filtering, aggregation, ranking, and comparative trend analysis—applied to large public datasets.
+This repository showcases SQL data analysis projects completed using Google BigQuery. Each project demonstrates core analytical competencies—aggregation, ranking, and comparative trend analysis—applied to large public datasets.
 Tools & Technologies: Google BigQuery, SQL, VS Code, Git/GitHub
 
 Featured Projects
